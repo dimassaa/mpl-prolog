@@ -1,0 +1,4 @@
+[ann, pat]
+[bob, ann, pat, jim]
+[pat, tom, bob]
+[(tom - bob), (bob - ann), (bob - pat), (pat - jim)]
